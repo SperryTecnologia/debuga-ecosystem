@@ -27,22 +27,30 @@ A terceira linha mostra os produtos. Todo caminho termina em pessoas no comando.
 ## O caminho de uma ligação no Debuga Voz
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
+%%{init: {"flowchart": {"nodeSpacing": 26, "rankSpacing": 42, "padding": 10, "curve": "basis"}}}%%
 flowchart TB
-    EXT["Um ramal"] ==>|"chamada interna"| PBX["Debuga Voz<br/>baseado em Asterisk"]
-    PBX ==>|"chamada interna"| TEAM["Ramais<br/>da equipe"]
-    CAR["Operadora<br/>tronco SIP"] -.->|"ligação recebida"| PBX
-    PBX ==>|"a IA atende primeiro,<br/>opcional"| AI["Atendente<br/>por voz"]
-    AI ==>|"transferência<br/>para um ramal"| TEAM
-    classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
-    classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
-    class PBX,AI product
-    class EXT,CAR,TEAM edge
-    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
+    IN["Ligação recebida<br/>tronco SIP da operadora"] -.-> PBX["Debuga Voz<br/>baseado em Asterisk"]
+    PBX --> HR{"Expediente<br/>e feriados"}
+    HR -->|"aberto · IA ligada"| AI["Atendente por voz<br/>identifica a empresa,<br/>o escritório ou a pessoa"]
+    HR -->|"aberto · IA desligada"| EXT["Ramal ou<br/>grupo de toque"]
+    HR -->|"fechado"| OFF["Fora do expediente<br/>ramal de plantão<br/>ou mensagem"]
+    AI ==>|"direciona a ligação"| EXT
+    AI -.->|"direciona a ligação"| MOB["Celular e<br/>outros canais"]
+    classDef proven fill:#0a0d09,stroke:#c7e46f,stroke-width:2px,color:#eef0e6
+    classDef lab fill:#0a0d09,stroke:#9caf7a,stroke-width:1.5px,color:#eef0e6
+    classDef validation fill:#0a0d09,stroke:#9caf7a,stroke-width:1.5px,stroke-dasharray:6 4,color:#eef0e6
+    classDef planned fill:transparent,stroke:#7d8674,stroke-width:1.2px,stroke-dasharray:2 4,color:#a7b09d
+    class PBX,AI,EXT proven
+    class HR,OFF lab
+    class IN validation
+    class MOB planned
+    linkStyle 0 stroke:#9caf7a,stroke-width:1.5px
+    linkStyle 1,2,3,4 stroke:#9caf7a,stroke-width:1.6px
+    linkStyle 5 stroke:#c7e46f,stroke-width:3px
+    linkStyle 6 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Linhas grossas verdes: comprovado em piloto. Isso vale para o caminho da chamada interna, de ramal para ramal, e para o atendimento com IA com direcionamento para um ramal, no nosso piloto interno. Linha pontilhada: ligações recebidas da operadora, em validação. Horários, regras e grupos de toque estão em laboratório.
+Como ler: **verde-claro**, com linha e borda grossas, está comprovado no nosso piloto interno (a atendente atende, identifica quem liga e direciona para um ramal, além das chamadas entre ramais). **Verde contínuo** está em laboratório (expediente, feriados, grupos de toque, fora do expediente). **Tracejado** está em validação (ligações de uma operadora real). **Cinza pontilhado** está planejado (celular e outros canais). Ligações para fora continuam bloqueadas por padrão.
 
 ## Princípios publicados
 

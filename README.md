@@ -54,25 +54,33 @@ Agentic AI to plan, execute and verify engineering and security tasks, with supe
 
 ## Architecture
 
-The path of a call in Debuga Voz, with the stage of each part. The internal call path and AI call answering with routing to an extension are proven in our internal pilot.
+How a call flows in the finished product, with the real stage of each part today.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
+%%{init: {"flowchart": {"nodeSpacing": 26, "rankSpacing": 42, "padding": 10, "curve": "basis"}}}%%
 flowchart TB
-    EXT["An extension"] ==>|"internal call"| PBX["Debuga Voz<br/>based on Asterisk"]
-    PBX ==>|"internal call"| TEAM["The team's<br/>extensions"]
-    CAR["Carrier<br/>SIP trunk"] -.->|"inbound call"| PBX
-    PBX ==>|"AI answers first,<br/>optional"| AI["AI voice<br/>attendant"]
-    AI ==>|"transfer to<br/>an extension"| TEAM
-    classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
-    classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
-    class PBX,AI product
-    class EXT,CAR,TEAM edge
-    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
+    IN["Incoming call<br/>carrier SIP trunk"] -.-> PBX["Debuga Voz<br/>based on Asterisk"]
+    PBX --> HR{"Business hours<br/>and holidays"}
+    HR -->|"open · AI on"| AI["AI voice attendant<br/>identifies the company,<br/>office or person"]
+    HR -->|"open · AI off"| EXT["Extension<br/>or ring group"]
+    HR -->|"closed"| OFF["After hours<br/>on-duty extension<br/>or message"]
+    AI ==>|"routes the call"| EXT
+    AI -.->|"routes the call"| MOB["Mobile phone<br/>and other channels"]
+    classDef proven fill:#0a0d09,stroke:#c7e46f,stroke-width:2px,color:#eef0e6
+    classDef lab fill:#0a0d09,stroke:#9caf7a,stroke-width:1.5px,color:#eef0e6
+    classDef validation fill:#0a0d09,stroke:#9caf7a,stroke-width:1.5px,stroke-dasharray:6 4,color:#eef0e6
+    classDef planned fill:transparent,stroke:#7d8674,stroke-width:1.2px,stroke-dasharray:2 4,color:#a7b09d
+    class PBX,AI,EXT proven
+    class HR,OFF lab
+    class IN validation
+    class MOB planned
+    linkStyle 0 stroke:#9caf7a,stroke-width:1.5px
+    linkStyle 1,2,3,4 stroke:#9caf7a,stroke-width:1.6px
+    linkStyle 5 stroke:#c7e46f,stroke-width:3px
+    linkStyle 6 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Thick green lines: proven in pilot. That covers the internal call path, extension to extension, and AI call answering with routing to an extension, in our internal pilot. Dotted line: inbound calls from a carrier, in validation. Business hours, rules and ring groups are in the lab.
+How to read it: **bright green**, thick line and outline, is proven in our internal pilot (the AI attendant answering, identifying the caller and routing to an extension, plus calls between extensions). **Solid green** is in the lab (business hours, holidays, ring groups, after hours). **Dashed** is in validation (calls from a real carrier). **Gray dotted** is planned (mobile phones and other channels). Outbound calls stay blocked by default.
 
 What the product site publishes about the design:
 
