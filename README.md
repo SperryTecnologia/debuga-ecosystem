@@ -36,7 +36,7 @@ A business phone system built on Asterisk. AI call answering is optional: the ph
 <img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> AI call answering, in our internal pilot: the AI voice attendant answers in Portuguese, identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.<br />
 <img src="assets/status/validation-en.svg" height="22" align="absmiddle" alt="In validation:" /> Inbound calls from a carrier.
 
-Every feature and its stage is listed in [Debuga Voz: features and stages](docs/en/debuga-voz.md).
+Every feature and its stage is listed in [Debuga Voz: features and stages](docs/en/debuga-voz.md). Download, installation guides and release progress: **[debuga-voz-releases](https://github.com/SperryTecnologia/debuga-voz-releases)**, coming soon.
 
 ### <img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> Debuga Rede
 
@@ -113,7 +113,7 @@ To report a vulnerability, follow [SECURITY.md](SECURITY.md). This repository ne
 
 **For customers:** start with a [technical assessment](https://voz.debuga.ai/#formulario) or try the [simulator](https://voz.debuga.ai/#simulador) in your browser.
 
-**For integrators:** this repository publishes no API reference, SDK or installation guide. If that changes, this is where it will be documented. SIP devices are evaluated by model and firmware, and there is no public list of approved models.
+**For integrators:** installation, update, rollback and package verification are documented in [debuga-voz-releases](https://github.com/SperryTecnologia/debuga-voz-releases), as drafts until the first release. There is no public API reference or SDK. SIP devices are evaluated by model and firmware, and there is no public list of approved models.
 
 ## FAQ
 
@@ -143,8 +143,8 @@ This content is public documentation of Sperry Tecnologia. All rights reserved. 
 
 - **Debuga:** [debuga.ai](https://debuga.ai), with a form to register your interest
 - **Debuga Voz:** [voz.debuga.ai](https://voz.debuga.ai), with a [technical assessment](https://voz.debuga.ai/#formulario) request
-- **Sperry Tecnologia:** [sperrytecnologia.com.br](https://www.sperrytecnologia.com.br) · [WhatsApp](https://wa.me/555137374357) · +55 51 3737-4357
-- **General contact and vulnerability reports:** [contato@sperrytecnologia.com.br](mailto:contato@sperrytecnologia.com.br)
+- **Sperry Tecnologia:** [sperrytecnologia.com.br](https://www.sperrytecnologia.com.br) · [contact form](https://www.sperrytecnologia.com.br/diagnostico)
+- **Vulnerability reports:** privately on GitHub, as described in [SECURITY.md](SECURITY.md)
 
 <p align="center">
   <sub>Debuga is a brand of <a href="https://github.com/SperryTecnologia">Sperry Tecnologia</a> · Porto Alegre, Brazil</sub>

@@ -8,9 +8,11 @@ Este repositório contém só documentação. O código-fonte dos produtos Debug
 
 ## Como relatar uma vulnerabilidade
 
-Escreva para **contato@sperrytecnologia.com.br**.
+Use o relato privado de vulnerabilidades do GitHub: abra a aba **Security** deste repositório e clique em **Report a vulnerability**. Só a Sperry Tecnologia vê o seu relato.
 
-Por favor, não descreva uma vulnerabilidade em uma issue, um pull request ou uma discussão pública. Use o e-mail acima.
+Se você não puder usar o GitHub, mande uma mensagem pelo [formulário de contato](https://www.sperrytecnologia.com.br/diagnostico) pedindo um contato de segurança. Não coloque nenhum detalhe da vulnerabilidade nesse formulário.
+
+Não descreva uma vulnerabilidade em issue, pull request ou discussão públicos.
 
 ## O que incluir
 
@@ -27,9 +29,9 @@ Não envie dados de outras pessoas, credenciais reais nem informações pessoais
 
 Esta política cobre os repositórios públicos em [github.com/SperryTecnologia](https://github.com/SperryTecnologia), incluindo este e os seis repositórios legados. Os repositórios legados são da geração anterior e são mantidos para consulta, sem evolução. Relatos sobre eles são recebidos, mas não há promessa de correção.
 
-Se você notou algo em um site oficial (www.sperrytecnologia.com.br, debuga.ai ou voz.debuga.ai) durante o uso normal, relate pelo mesmo endereço. Outros domínios não estão cobertos.
+Se você notou algo em um site oficial (www.sperrytecnologia.com.br, debuga.ai ou voz.debuga.ai) durante o uso normal, relate pelo mesmo canal. Outros domínios não estão cobertos.
 
-Esta política não autoriza teste de nenhum sistema. Se você não tem certeza se algo cabe aqui, escreva para o mesmo endereço e pergunte. Não teste.
+Esta política não autoriza teste de nenhum sistema. Se você não tem certeza se algo cabe aqui, pergunte pelo mesmo canal. Não teste.
 
 ## O que pedimos que você não faça
 
