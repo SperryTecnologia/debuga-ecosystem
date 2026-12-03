@@ -117,7 +117,6 @@ Para relatar uma vulnerabilidade, siga o [SECURITY.pt-BR.md](SECURITY.pt-BR.md).
 | Roadmap, sem datas | [roadmap.md](docs/en/roadmap.md) | [roadmap.md](docs/pt-br/roadmap.md) |
 | Perguntas frequentes | [faq.md](docs/en/faq.md) | [faq.md](docs/pt-br/faq.md) |
 | Rótulos de estado | [status-labels.md](docs/en/status-labels.md) | [status-labels.md](docs/pt-br/status-labels.md) |
-| Repositórios legados | [legacy.md](docs/en/legacy.md) | [legacy.md](docs/pt-br/legacy.md) |
 
 **Para clientes:** comece por uma [avaliação técnica](https://voz.debuga.ai/#formulario) ou experimente o [simulador](https://voz.debuga.ai/#simulador) no navegador.
 
@@ -138,10 +137,6 @@ Sim. Segundo o site do produto, esse modo foi provado em laboratório sem chamar
 </details>
 
 Mais respostas nas [Perguntas frequentes](docs/pt-br/faq.md).
-
-## Repositórios legados
-
-Seis repositórios anteriores desta conta pertencem à geração anterior do Debuga. Continuam públicos para consulta, não estão em desenvolvimento e não descrevem os produtos acima. A lista está em [Repositórios legados](docs/pt-br/legacy.md).
 
 ## Licença
 

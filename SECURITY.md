@@ -27,7 +27,7 @@ Do not send other people's data, real credentials or personal information. If th
 
 ## What you can report
 
-This policy covers the public repositories at [github.com/SperryTecnologia](https://github.com/SperryTecnologia), including this one and the six legacy repositories. The legacy repositories belong to the previous generation and are kept for reference, with no further development. Reports about them are received, but no fix is promised.
+This policy covers the public repositories at [github.com/SperryTecnologia](https://github.com/SperryTecnologia), including this one.
 
 If you noticed something on an official site (www.sperrytecnologia.com.br, debuga.ai or voz.debuga.ai) while using it normally, report it through the same channel. Other domains are not covered.
 

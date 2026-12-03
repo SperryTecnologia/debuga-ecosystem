@@ -27,7 +27,7 @@ Não envie dados de outras pessoas, credenciais reais nem informações pessoais
 
 ## O que você pode relatar
 
-Esta política cobre os repositórios públicos em [github.com/SperryTecnologia](https://github.com/SperryTecnologia), incluindo este e os seis repositórios legados. Os repositórios legados são da geração anterior e são mantidos para consulta, sem evolução. Relatos sobre eles são recebidos, mas não há promessa de correção.
+Esta política cobre os repositórios públicos em [github.com/SperryTecnologia](https://github.com/SperryTecnologia), incluindo este.
 
 Se você notou algo em um site oficial (www.sperrytecnologia.com.br, debuga.ai ou voz.debuga.ai) durante o uso normal, relate pelo mesmo canal. Outros domínios não estão cobertos.
 

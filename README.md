@@ -117,7 +117,6 @@ To report a vulnerability, follow [SECURITY.md](SECURITY.md). This repository ne
 | Roadmap, without dates | [roadmap.md](docs/en/roadmap.md) | [roadmap.md](docs/pt-br/roadmap.md) |
 | Frequently asked questions | [faq.md](docs/en/faq.md) | [faq.md](docs/pt-br/faq.md) |
 | Status labels | [status-labels.md](docs/en/status-labels.md) | [status-labels.md](docs/pt-br/status-labels.md) |
-| Legacy repositories | [legacy.md](docs/en/legacy.md) | [legacy.md](docs/pt-br/legacy.md) |
 
 **For customers:** start with a [technical assessment](https://voz.debuga.ai/#formulario) or try the [simulator](https://voz.debuga.ai/#simulador) in your browser.
 
@@ -138,10 +137,6 @@ Yes. The product site states that this mode was proven in the lab without callin
 </details>
 
 More answers are in the [FAQ](docs/en/faq.md).
-
-## Legacy repositories
-
-Six earlier repositories on this account belong to the previous generation of Debuga. They stay public for reference, are not being developed, and do not describe the products above. They are listed in [Legacy repositories](docs/en/legacy.md).
 
 ## License
 
