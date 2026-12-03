@@ -2,14 +2,14 @@
 
 # Debuga Voz: recursos e estágios
 
-O Debuga Voz é uma central telefônica empresarial sobre Asterisk, com IA opcional e implantação assistida depois de uma avaliação técnica. O site do produto é [voz.debuga.ai](https://voz.debuga.ai).
+O Debuga Voz é uma central telefônica empresarial baseada em Asterisk, com IA opcional e implantação assistida depois de uma avaliação técnica. O site do produto é [voz.debuga.ai](https://voz.debuga.ai).
 
 Onde ele está hoje, segundo a Sperry Tecnologia:
 
 <img src="../../assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Ramais, chamadas internas e áudio nos dois sentidos, em piloto real.<br />
-<img src="../../assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> Atendimento com IA, em construção e em homologação.
+<img src="../../assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Atendimento com IA, no nosso piloto interno: a atendente por voz atende em português, identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Ainda não está à venda.
 
-**Comprovado em piloto** vale só para ramais, chamadas internas e áudio nos dois sentidos nessas chamadas. Nenhum outro recurso tem esse rótulo. Nada está aberto para contratação ou assinatura.
+**Comprovado em piloto** vale só para ramais, chamadas internas e áudio nos dois sentidos nessas chamadas, e para o atendimento com IA no nosso piloto interno: atender, identificar quem liga (empresa, escritório ou pessoa) e direcionar a ligação para um ramal. Nenhum outro recurso tem esse rótulo. Nada está aberto para contratação ou assinatura.
 
 O site do produto rotula o Debuga Voz como em laboratório e como produto em desenvolvimento. Segundo o site:
 
@@ -28,7 +28,7 @@ As tabelas abaixo listam os recursos e o estágio de cada um. Os estágios são 
 <img src="../../assets/status/planned-pt.svg" height="22" align="absmiddle" alt="Planejado:" /> Direção declarada, sem data.<br />
 <img src="../../assets/status/notoffered-pt.svg" height="22" align="absmiddle" alt="Não oferecido hoje:" /> O produto não tem esse recurso hoje.
 
-Em duas linhas, ramais SIP e atendente por voz, o rótulo do site e a declaração da Sperry Tecnologia são diferentes. As duas aparecem, cada uma com a sua fonte. Todos os rótulos estão definidos em [Rótulos de estado](status-labels.md).
+Em três linhas, ramais SIP, atendente por voz e passagem da IA para a equipe, o rótulo do site e a declaração da Sperry Tecnologia são diferentes. As duas aparecem, cada uma com a sua fonte. Todos os rótulos estão definidos em [Rótulos de estado](status-labels.md).
 
 ## Recursos por categoria
 
@@ -63,7 +63,7 @@ Segundo o site do produto, a compatibilidade de aparelhos é registrada por mode
 
 | Recurso | Estágio |
 |---|---|
-| Atendente por voz | **Em laboratório** no site do produto. **Em desenvolvimento** e homologação segundo a Sperry Tecnologia. |
+| Atendente por voz | **Em laboratório** no site do produto. **Comprovado em piloto** no nosso piloto interno, segundo a Sperry Tecnologia. Não está à venda. |
 | Central sem IA | **Em laboratório** |
 | Voz e instruções pelo painel | **Em validação** |
 | Interrupção natural da fala | **Em validação** |
@@ -72,7 +72,7 @@ Segundo o site do produto, a compatibilidade de aparelhos é registrada por mode
 | IA gerenciada pela Sperry | **Planejado** |
 | Consulta a sistemas da empresa | **Planejado** |
 
-As demais linhas levam os rótulos do site. Elas não mudam a declaração acima: o atendimento com IA, como um todo, está em desenvolvimento e homologação.
+As demais linhas levam os rótulos do site. O piloto é interno. O lançamento ainda depende de homologação.
 
 Segundo o site do produto, a central sem IA foi provada em laboratório sem chamar provedor externo. A chave de IA do cliente fica só no servidor, cifrada.
 
@@ -80,7 +80,7 @@ Segundo o site do produto, a central sem IA foi provada em laboratório sem cham
 
 | Recurso | Estágio |
 |---|---|
-| Da IA para a equipe | **Em validação** |
+| Da IA para a equipe | **Em validação** no site do produto. **Comprovado em piloto** no nosso piloto interno, como transferência para um ramal, segundo a Sperry Tecnologia. |
 | Pelo aparelho e assistida | **Não oferecido hoje** |
 
 ### Histórico e controle
@@ -132,6 +132,6 @@ Segundo o site do produto:
 ## De onde vêm estas informações
 
 - **O site do produto.** [voz.debuga.ai](https://voz.debuga.ai), lido em 18 de novembro de 2026. É a fonte dos estágios das tabelas, dos modelos de entrega e da lista do que o produto não faz hoje.
-- **A Sperry Tecnologia.** Duas declarações desta página são da empresa: o resultado do piloto (ramais, chamadas internas e áudio nos dois sentidos) e o estágio do atendimento com IA (em desenvolvimento e homologação).
+- **A Sperry Tecnologia.** Duas declarações desta página são da empresa: o resultado do piloto (ramais, chamadas internas e áudio nos dois sentidos) e o piloto interno do atendimento com IA (atende, identifica quem liga e direciona a ligação para um ramal).
 
 O site também diz que o produto está em desenvolvimento, que recursos, modalidades e condições podem mudar até o lançamento e que os preços são sob proposta. O código-fonte do Debuga Voz é privado, e não existe repositório público dele.

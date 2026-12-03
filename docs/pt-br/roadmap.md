@@ -7,6 +7,7 @@ Um retrato do estado atual e das direções publicadas nos sites oficiais. Não 
 ## Comprovado em piloto
 
 - Debuga Voz: ramais, chamadas internas e áudio nos dois sentidos.
+- Debuga Voz: atendimento com IA que identifica quem liga e direciona a ligação para um ramal, no nosso piloto interno.
 
 ## Em laboratório
 
@@ -14,11 +15,11 @@ Um retrato do estado atual e das direções publicadas nos sites oficiais. Não 
 
 ## Em validação
 
-- Debuga Voz: ligações recebidas da operadora; rotas de entrada; passagem da IA para a equipe; aparelhos e softphones; voz e instruções pelo painel; interrupção natural da fala; chave de IA própria do cliente; limites de gasto com IA; histórico de chamadas; trilha de auditoria; o caminho de adoção.
+- Debuga Voz: ligações recebidas da operadora; rotas de entrada; aparelhos e softphones; voz e instruções pelo painel; interrupção natural da fala; chave de IA própria do cliente; limites de gasto com IA; histórico de chamadas; trilha de auditoria; o caminho de adoção.
 
 ## Em desenvolvimento
 
-- Debuga Voz: atendimento com IA, em homologação.
+- Debuga Voz: atendimento com IA para lançamento, em homologação junto com uma operadora real.
 - Debuga Rede: o produto. Seis áreas planejadas, nenhuma concluída.
 - Agente Debuga: a fundação técnica.
 

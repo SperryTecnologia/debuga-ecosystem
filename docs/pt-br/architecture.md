@@ -29,24 +29,24 @@ A terceira linha mostra os produtos. Todo caminho termina em pessoas no comando.
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
 flowchart TB
-    EXT["Um ramal"] ==>|"chamada interna"| PBX["Debuga Voz<br/>sobre Asterisk"]
+    EXT["Um ramal"] ==>|"chamada interna"| PBX["Debuga Voz<br/>baseado em Asterisk"]
     PBX ==>|"chamada interna"| TEAM["Ramais<br/>da equipe"]
     CAR["Operadora<br/>tronco SIP"] -.->|"ligação recebida"| PBX
-    PBX -->|"a IA atende primeiro,<br/>opcional"| AI["Atendente<br/>por voz"]
-    AI -.->|"passagem"| TEAM
+    PBX ==>|"a IA atende primeiro,<br/>opcional"| AI["Atendente<br/>por voz"]
+    AI ==>|"transferência<br/>para um ramal"| TEAM
     classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
     classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
     class PBX,AI product
     class EXT,CAR,TEAM edge
-    linkStyle 0,1 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2,3,4 stroke:#7d8674,stroke-width:1.2px
+    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
+    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Linhas grossas verdes: o caminho da chamada interna, de ramal para ramal, comprovado em piloto. Linha fina: atendimento com IA, em desenvolvimento. Linhas pontilhadas: em validação. Horários, regras e grupos de toque estão em laboratório.
+Linhas grossas verdes: comprovado em piloto. Isso vale para o caminho da chamada interna, de ramal para ramal, e para o atendimento com IA com direcionamento para um ramal, no nosso piloto interno. Linha pontilhada: ligações recebidas da operadora, em validação. Horários, regras e grupos de toque estão em laboratório.
 
 ## Princípios publicados
 
-- **Asterisk mínimo.** O Debuga Voz é construído sobre Asterisk, e o Asterisk só carrega os módulos que o Debuga usa.
+- **Asterisk mínimo.** O Debuga Voz é baseado em Asterisk, e o Asterisk só carrega os módulos que o Debuga usa.
 - **Isolamento entre empresas.** Cada empresa fica isolada das outras. Isso está em laboratório.
 - **IA opcional.** A central funciona com ou sem IA, e a escolha vale para a central inteira.
 - **Local primeiro.** O Debuga Voz Local, foco atual, é pensado para rodar dentro da rede do próprio cliente. Sem Internet, o desenho mantém ramais, chamadas internas e contingência, a homologar; a IA e os troncos da operadora dependem de Internet.

@@ -24,7 +24,7 @@ English and Brazilian Portuguese. The two versions say the same thing.
 Answers according to the product site, unless stated otherwise.
 
 **What already works?**
-According to Sperry Tecnologia: extensions, internal calls and two-way audio, in a real pilot. AI call answering is in development and acceptance testing.
+According to Sperry Tecnologia: extensions, internal calls and two-way audio, in a real pilot. AI call answering runs in our internal pilot: it answers, identifies who is calling (company, office or person) and routes the call to the right extension. Routing to mobile phones and other channels is planned. It is not for sale yet.
 
 **Does the phone system work without AI?**
 Yes. This mode was proven in the lab without calling any external provider.

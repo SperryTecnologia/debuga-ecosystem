@@ -7,9 +7,9 @@ Debuga Voz is a business phone system built on Asterisk, with optional AI and as
 Where it stands today, as stated by Sperry Tecnologia:
 
 <img src="../../assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> Extensions, internal calls and two-way audio, in a real pilot.<br />
-<img src="../../assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> AI call answering, being built and going through acceptance testing.
+<img src="../../assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> AI call answering, in our internal pilot: the AI voice attendant answers in Portuguese, identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.
 
-**Proven in pilot** applies only to extensions, internal calls and two-way audio in those calls. No other feature carries that label. Nothing is open for purchase or subscription.
+**Proven in pilot** applies only to extensions, internal calls and two-way audio in those calls, and to AI call answering in our internal pilot: answering, identifying who is calling (company, office or person) and routing the call to an extension. No other feature carries that label. Nothing is open for purchase or subscription.
 
 The product site labels Debuga Voz as in the lab and as a product in development. According to the product site:
 
@@ -28,7 +28,7 @@ Each table below lists features and the stage of each one. The stages are the on
 <img src="../../assets/status/planned-en.svg" height="22" align="absmiddle" alt="Planned:" /> Stated direction, no date.<br />
 <img src="../../assets/status/notoffered-en.svg" height="22" align="absmiddle" alt="Not offered today:" /> The product does not have this feature today.
 
-In two rows, SIP extensions and the AI voice attendant, the label on the product site and the statement by Sperry Tecnologia differ. Both are shown, each with its source. Every label is defined in [Status labels](status-labels.md).
+In three rows, SIP extensions, the AI voice attendant and the handoff from the AI to the team, the label on the product site and the statement by Sperry Tecnologia differ. Both are shown, each with its source. Every label is defined in [Status labels](status-labels.md).
 
 ## Features by category
 
@@ -63,7 +63,7 @@ According to the product site, device compatibility is recorded by tested model 
 
 | Feature | Stage |
 |---|---|
-| AI voice attendant | **In the lab** on the product site. **In development** and acceptance testing according to Sperry Tecnologia. |
+| AI voice attendant | **In the lab** on the product site. **Proven in pilot** in our internal pilot, according to Sperry Tecnologia. Not for sale. |
 | Phone system without AI | **In the lab** |
 | Voice and instructions, set in the control panel | **In validation** |
 | Natural interruption of speech | **In validation** |
@@ -72,7 +72,7 @@ According to the product site, device compatibility is recorded by tested model 
 | AI managed by Sperry | **Planned** |
 | Lookups in the company's systems | **Planned** |
 
-The other rows carry the labels of the product site. They do not change the statement above: AI call answering as a whole is in development and acceptance testing.
+The other rows carry the labels of the product site. The pilot is internal. Release still depends on acceptance testing.
 
 According to the product site, the phone system without AI was proven in the lab without calling any external provider. A customer's own AI key stays on the server only, encrypted.
 
@@ -80,7 +80,7 @@ According to the product site, the phone system without AI was proven in the lab
 
 | Feature | Stage |
 |---|---|
-| Handoff from the AI to the team | **In validation** |
+| Handoff from the AI to the team | **In validation** on the product site. **Proven in pilot** in our internal pilot, as a transfer to an extension, according to Sperry Tecnologia. |
 | Transfer from the device, and attended transfer | **Not offered today** |
 
 ### History and control
@@ -132,6 +132,6 @@ According to the product site:
 ## Where this comes from
 
 - **The product site.** [voz.debuga.ai](https://voz.debuga.ai), read on 18 November 2026. It is the source of the stages in the tables, of the delivery models and of the list of what the product does not do today.
-- **Sperry Tecnologia.** Two statements on this page are the company's own: the pilot result, which covers extensions, internal calls and two-way audio, and the stage of AI call answering, which is in development and acceptance testing.
+- **Sperry Tecnologia.** Two statements on this page are the company's own: the pilot result, which covers extensions, internal calls and two-way audio, and the internal pilot of AI call answering, which answers, identifies who is calling and routes the call to an extension.
 
 The product site also says that the product is in development, that features, delivery models and conditions may change until launch, and that prices are given on proposal. The source code of Debuga Voz is private, and there is no public repository for it.

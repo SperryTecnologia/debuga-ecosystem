@@ -33,8 +33,8 @@ A business phone system built on Asterisk. AI call answering is optional: the ph
 
 <img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> Extensions, internal calls and two-way audio, in a real pilot.<br />
 <img src="assets/status/lab-en.svg" height="22" align="absmiddle" alt="In the lab:" /> Ring groups, business hours and holidays, fallback when nobody answers.<br />
-<img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> AI call answering, being built and going through acceptance testing.<br />
-<img src="assets/status/validation-en.svg" height="22" align="absmiddle" alt="In validation:" /> Inbound calls from a carrier, and the handoff from the AI to the team.
+<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> AI call answering, in our internal pilot: the AI voice attendant answers in Portuguese, identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.<br />
+<img src="assets/status/validation-en.svg" height="22" align="absmiddle" alt="In validation:" /> Inbound calls from a carrier.
 
 Every feature and its stage is listed in [Debuga Voz: features and stages](docs/en/debuga-voz.md).
 
@@ -54,25 +54,25 @@ Agentic AI to plan, execute and verify engineering and security tasks, with supe
 
 ## Architecture
 
-The path of a call in Debuga Voz, with the stage of each part. Only the internal call path is proven in pilot.
+The path of a call in Debuga Voz, with the stage of each part. The internal call path and AI call answering with routing to an extension are proven in our internal pilot.
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
 flowchart TB
-    EXT["An extension"] ==>|"internal call"| PBX["Debuga Voz<br/>on Asterisk"]
+    EXT["An extension"] ==>|"internal call"| PBX["Debuga Voz<br/>based on Asterisk"]
     PBX ==>|"internal call"| TEAM["The team's<br/>extensions"]
     CAR["Carrier<br/>SIP trunk"] -.->|"inbound call"| PBX
-    PBX -->|"AI answers first,<br/>optional"| AI["AI voice<br/>attendant"]
-    AI -.->|"handoff"| TEAM
+    PBX ==>|"AI answers first,<br/>optional"| AI["AI voice<br/>attendant"]
+    AI ==>|"transfer to<br/>an extension"| TEAM
     classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
     classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
     class PBX,AI product
     class EXT,CAR,TEAM edge
-    linkStyle 0,1 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2,3,4 stroke:#7d8674,stroke-width:1.2px
+    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
+    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Thick green lines: the internal call path, extension to extension, proven in pilot. Thin line: AI call answering, in development. Dotted lines: in validation. Business hours, rules and ring groups are in the lab.
+Thick green lines: proven in pilot. That covers the internal call path, extension to extension, and AI call answering with routing to an extension, in our internal pilot. Dotted line: inbound calls from a carrier, in validation. Business hours, rules and ring groups are in the lab.
 
 What the product site publishes about the design:
 

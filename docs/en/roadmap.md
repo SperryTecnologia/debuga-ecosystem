@@ -7,6 +7,7 @@ A snapshot of the current state and of the directions published on the official 
 ## Proven in pilot
 
 - Debuga Voz: extensions, internal calls and two-way audio.
+- Debuga Voz: AI call answering that identifies the caller and routes the call to an extension, in our internal pilot.
 
 ## In the lab
 
@@ -14,11 +15,11 @@ A snapshot of the current state and of the directions published on the official 
 
 ## In validation
 
-- Debuga Voz: inbound calls from a carrier; inbound routes; handoff from the AI to the team; devices and softphones; voice and instructions in the control panel; natural interruption of speech; the customer's own AI key; AI spending limits; call history; audit trail; the adoption path.
+- Debuga Voz: inbound calls from a carrier; inbound routes; devices and softphones; voice and instructions in the control panel; natural interruption of speech; the customer's own AI key; AI spending limits; call history; audit trail; the adoption path.
 
 ## In development
 
-- Debuga Voz: AI call answering, in acceptance testing.
+- Debuga Voz: AI call answering for release, in acceptance testing together with a real carrier.
 - Debuga Rede: the product. Six areas are planned and none is finished.
 - Agente Debuga: the technical foundation.
 

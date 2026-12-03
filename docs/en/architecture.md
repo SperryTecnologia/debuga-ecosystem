@@ -29,20 +29,20 @@ The third row shows the products. Every path ends with people in charge. This is
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
 flowchart TB
-    EXT["An extension"] ==>|"internal call"| PBX["Debuga Voz<br/>on Asterisk"]
+    EXT["An extension"] ==>|"internal call"| PBX["Debuga Voz<br/>based on Asterisk"]
     PBX ==>|"internal call"| TEAM["The team's<br/>extensions"]
     CAR["Carrier<br/>SIP trunk"] -.->|"inbound call"| PBX
-    PBX -->|"AI answers first,<br/>optional"| AI["AI voice<br/>attendant"]
-    AI -.->|"handoff"| TEAM
+    PBX ==>|"AI answers first,<br/>optional"| AI["AI voice<br/>attendant"]
+    AI ==>|"transfer to<br/>an extension"| TEAM
     classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
     classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
     class PBX,AI product
     class EXT,CAR,TEAM edge
-    linkStyle 0,1 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2,3,4 stroke:#7d8674,stroke-width:1.2px
+    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
+    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Thick green lines: the internal call path, extension to extension, proven in pilot. Thin line: AI call answering, in development. Dotted lines: in validation. Business hours, rules and ring groups are in the lab.
+Thick green lines: proven in pilot. That covers the internal call path, extension to extension, and AI call answering with routing to an extension, in our internal pilot. Dotted line: inbound calls from a carrier, in validation. Business hours, rules and ring groups are in the lab.
 
 ## Published principles
 

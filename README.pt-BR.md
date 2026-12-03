@@ -29,12 +29,12 @@
 
 ### <img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> Debuga Voz
 
-Central telefônica empresarial sobre Asterisk. O atendimento com IA é opcional: a central funciona com ou sem ele. Veja [voz.debuga.ai](https://voz.debuga.ai).
+Central telefônica empresarial baseada em Asterisk. O atendimento com IA é opcional: a central funciona com ou sem ele. Veja [voz.debuga.ai](https://voz.debuga.ai).
 
 <img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Ramais, chamadas internas e áudio nos dois sentidos, em piloto real.<br />
 <img src="assets/status/lab-pt.svg" height="22" align="absmiddle" alt="Em laboratório:" /> Grupos de toque, horários e feriados, contingência quando ninguém atende.<br />
-<img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> Atendimento com IA, em construção e em homologação.<br />
-<img src="assets/status/validation-pt.svg" height="22" align="absmiddle" alt="Em validação:" /> Ligações recebidas da operadora e a passagem da IA para a equipe.
+<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Atendimento com IA, no nosso piloto interno: a atendente por voz atende em português, identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Ainda não está à venda.<br />
+<img src="assets/status/validation-pt.svg" height="22" align="absmiddle" alt="Em validação:" /> Ligações recebidas da operadora.
 
 Cada recurso e o seu estágio estão em [Debuga Voz: recursos e estágios](docs/pt-br/debuga-voz.md).
 
@@ -54,29 +54,29 @@ IA agêntica para planejar, executar e verificar tarefas de engenharia e seguran
 
 ## Arquitetura
 
-O caminho de uma ligação no Debuga Voz, com o estágio de cada parte. Só o caminho da chamada interna está comprovado em piloto.
+O caminho de uma ligação no Debuga Voz, com o estágio de cada parte. O caminho da chamada interna e o atendimento com IA com direcionamento para um ramal estão comprovados no nosso piloto interno.
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 22, "rankSpacing": 38, "padding": 9}}}%%
 flowchart TB
-    EXT["Um ramal"] ==>|"chamada interna"| PBX["Debuga Voz<br/>sobre Asterisk"]
+    EXT["Um ramal"] ==>|"chamada interna"| PBX["Debuga Voz<br/>baseado em Asterisk"]
     PBX ==>|"chamada interna"| TEAM["Ramais<br/>da equipe"]
     CAR["Operadora<br/>tronco SIP"] -.->|"ligação recebida"| PBX
-    PBX -->|"a IA atende primeiro,<br/>opcional"| AI["Atendente<br/>por voz"]
-    AI -.->|"passagem"| TEAM
+    PBX ==>|"a IA atende primeiro,<br/>opcional"| AI["Atendente<br/>por voz"]
+    AI ==>|"transferência<br/>para um ramal"| TEAM
     classDef product fill:#0a0d09,stroke:#4a5835,stroke-width:1.5px,color:#eef0e6
     classDef edge fill:transparent,stroke:#7d8674,stroke-width:1px
     class PBX,AI product
     class EXT,CAR,TEAM edge
-    linkStyle 0,1 stroke:#9caf7a,stroke-width:3px
-    linkStyle 2,3,4 stroke:#7d8674,stroke-width:1.2px
+    linkStyle 0,1,3,4 stroke:#9caf7a,stroke-width:3px
+    linkStyle 2 stroke:#7d8674,stroke-width:1.2px
 ```
 
-Linhas grossas verdes: o caminho da chamada interna, de ramal para ramal, comprovado em piloto. Linha fina: atendimento com IA, em desenvolvimento. Linhas pontilhadas: em validação. Horários, regras e grupos de toque estão em laboratório.
+Linhas grossas verdes: comprovado em piloto. Isso vale para o caminho da chamada interna, de ramal para ramal, e para o atendimento com IA com direcionamento para um ramal, no nosso piloto interno. Linha pontilhada: ligações recebidas da operadora, em validação. Horários, regras e grupos de toque estão em laboratório.
 
 O que o site do produto publica sobre o desenho:
 
-- A central é construída sobre Asterisk, e o Asterisk só carrega os módulos que o Debuga usa.
+- A central é baseada em Asterisk, e o Asterisk só carrega os módulos que o Debuga usa.
 - Cada empresa fica isolada das outras. Isso está em laboratório.
 - A IA é opcional. A empresa escolhe se a IA atende primeiro ou se a ligação vai direto aos ramais.
 - O Debuga Voz Local, foco atual, é pensado para rodar dentro da rede do próprio cliente, depois de uma avaliação técnica. Nada está liberado para venda.

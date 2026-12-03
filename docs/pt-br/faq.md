@@ -24,7 +24,7 @@ Inglês e português do Brasil. As duas versões dizem a mesma coisa.
 Respostas segundo o site do produto, salvo indicação em contrário.
 
 **O que já funciona?**
-Segundo a Sperry Tecnologia: ramais, chamadas internas e áudio nos dois sentidos, em piloto real. O atendimento com IA está em desenvolvimento e homologação.
+Segundo a Sperry Tecnologia: ramais, chamadas internas e áudio nos dois sentidos, em piloto real. O atendimento com IA roda no nosso piloto interno: atende, identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Direcionar para celular e outros canais está planejado. Ainda não está à venda.
 
 **A central funciona sem IA?**
 Sim. Esse modo foi provado em laboratório sem chamar provedor externo.

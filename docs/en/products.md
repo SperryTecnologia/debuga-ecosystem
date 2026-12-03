@@ -11,9 +11,9 @@ Status is stated per part, not only per product. Labels are defined in [Status l
 Telephony and intelligent call answering. A business phone system built on Asterisk, with optional AI call answering and assisted deployment after a technical assessment. Site: [voz.debuga.ai](https://voz.debuga.ai).
 
 <img src="../../assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> Extensions, internal calls and two-way audio, in a real pilot.<br />
-<img src="../../assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> AI call answering, being built and going through acceptance testing.
+<img src="../../assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> AI call answering, in our internal pilot: the AI voice attendant answers in Portuguese, identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.
 
-What does not exist yet: answering customer calls, a real carrier that has passed acceptance testing, a released commercial service. Every feature and its stage is in [Debuga Voz: features and stages](debuga-voz.md).
+What does not exist yet: a public release, a real carrier that has passed acceptance testing, a released commercial service. Every feature and its stage is in [Debuga Voz: features and stages](debuga-voz.md).
 
 ## <img src="../../assets/brand/dot-rede.svg" width="11" height="11" alt="" /> Debuga Rede
 

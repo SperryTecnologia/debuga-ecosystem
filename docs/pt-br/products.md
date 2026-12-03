@@ -8,12 +8,12 @@ O estado é declarado por parte, não só por produto. Os rótulos estão defini
 
 ## <img src="../../assets/brand/dot-voz.svg" width="11" height="11" alt="" /> Debuga Voz
 
-Telefonia e atendimento inteligente. Central telefônica empresarial sobre Asterisk, com atendimento por IA opcional e implantação assistida depois de uma avaliação técnica. Site: [voz.debuga.ai](https://voz.debuga.ai).
+Telefonia e atendimento inteligente. Central telefônica empresarial baseada em Asterisk, com atendimento por IA opcional e implantação assistida depois de uma avaliação técnica. Site: [voz.debuga.ai](https://voz.debuga.ai).
 
 <img src="../../assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Ramais, chamadas internas e áudio nos dois sentidos, em piloto real.<br />
-<img src="../../assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> Atendimento com IA, em construção e em homologação.
+<img src="../../assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> Atendimento com IA, no nosso piloto interno: a atendente por voz atende em português, identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Ainda não está à venda.
 
-O que ainda não existe: atendimento a ligações de clientes, operadora real homologada, serviço comercial liberado. Cada recurso e o seu estágio estão em [Debuga Voz: recursos e estágios](debuga-voz.md).
+O que ainda não existe: versão pública para baixar, operadora real homologada, serviço comercial liberado. Cada recurso e o seu estágio estão em [Debuga Voz: recursos e estágios](debuga-voz.md).
 
 ## <img src="../../assets/brand/dot-rede.svg" width="11" height="11" alt="" /> Debuga Rede
 
